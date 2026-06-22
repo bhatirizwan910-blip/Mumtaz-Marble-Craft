@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mumtaz Marble Craft | Premium Stone Carving & Construction</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #fcfcfc;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: #1a252f;
+            color: #fff;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid #d4af37; /* Gold accent */
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #fff;
+        }
+        .logo span {
+            color: #d4af37;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 37, 47, 0.85), rgba(26, 37, 47, 0.85)), 
+                        url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            color: #bdc3c7;
+            max-width: 600px;
+        }
+        .btn {
+            background: #d4af37;
+            color: #1a252f;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #fff;
+        }
+
+        /* About Section */
+        .about {
+            padding: 80px 10%;
+            text-align: center;
+            background: #fff;
+        }
+        .about h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        .about h2::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background: #d4af37;
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .about p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 30px auto 0 auto;
+            color: #555;
+        }
+
+        /* Services Section */
+        .services {
+            background: #f4f6f7;
+            padding: 80px 10%;
+            text-align: center;
+        }
+        .services h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: #fff;
+            padding: 40px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border-top: 4px solid #1a252f;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-top: 4px solid #d4af37;
+        }
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #1a252f;
+        }
+        .card p {
+            color: #666;
+            font-size: 15px;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 80px 10%;
+            text-align: center;
+            background: #1a252f;
+            color: #fff;
+        }
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .contact-info {
+            margin-top: 30px;
+            font-size: 20px;
+        }
+        .contact-info p {
+            margin: 15px 0;
+        }
+        .contact-info a {
+            color: #d4af37;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #11181f;
+            color: #7f8c8d;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            border-top: 1px solid #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">MUMTAZ <span>MARBLE CRAFT</span></div>
+        <nav>
+            <a href="#about">Our Legacy</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Crafting Masterpieces Since 1980</h1>
+        <p>Transforming premium raw stone into architectural luxury and timeless art assets.</p>
+        <a href="#contact" class="btn">Get a Quote</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>Our Family Legacy</h2>
+        <p>
+            Established in 1980 in the historic heart of Makrana, Rajasthan, Mumtaz Marble Craft carries forward a proud, decades-long family heritage. We specialize in bringing raw stone to life. Our work seamlessly combines traditional artisan craftsmanship with modern structural precision, ensuring every project stands as a timeless testament to quality, durability, and luxury.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>Specialized Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Custom Stone Carving</h3>
+                <p>Intricate, bespoke hand-carving and artistic stone detailing tailored perfectly to architectural blueprints.</p>
+            </div>
+            <div class="card">
+                <h3>Premium Marble Crafting</h3>
+                <p>Sourcing, processing, and refining top-tier Makrana marble variants for luxury applications.</p>
+            </div>
+            <div class="card">
+                <h3>Architectural Construction</h3>
+                <p>Full-scale residential and structural project execution focusing on robust building practices and high-end masonry.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Let's Build Something Timeless</h2>
+        <p>Get in touch with us today to discuss your next construction or specialized carving project.</p>
+        <div class="contact-info">
+            <p>📞 <strong>Phone:</strong> <a href="tel:+919785815419">+91 97858 15419</a></p>
+            <p>📍 <strong>Location:</strong> Makrana, Rajasthan, India</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mumtaz Marble Craft. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
